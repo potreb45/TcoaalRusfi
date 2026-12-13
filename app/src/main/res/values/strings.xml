@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TCOAAL Русификатор</string>
+    <string name="game_title">The Coffin of Andy and Leyley</string>
+    <string name="translation_subtitle">Перевод «Бесконечная Алиса» · 3.0.13</string>
+    <string name="menu_log">Журнал</string>
+    <string name="menu_about">О программе</string>
+    <string name="btn_install_rus">Установить русификатор</string>
+    <string name="btn_reinstall_rus">Переустановить перевод</string>
+    <string name="btn_continue_install">Продолжить установку</string>
+    <string name="btn_pick_apk">Выбрать файл игры</string>
+    <string name="btn_other_file">Другой файл</string>
+    <string name="btn_save_file">Сохранить APK</string>
+    <string name="btn_open_game">Открыть игру</string>
+    <string name="about_title">О программе</string>
+    <string name="about_body">TCOAAL Русификатор (MIT License)\n\nВстроенный перевод:\n«Бесконечная Алиса» (3.0.13)\nSteam Workshop #3115269872\n\nЧто делает приложение:\n• добавляет assets/www/languages/Русский.cld\n• обновляет индекс payload-manifest.json\n• переподписывает APK локальным ключом (v1/v2/v3)\n\nКод игры (classes.dex), манифест и модули лицензии не изменяются.</string>
+</resources>

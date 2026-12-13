@@ -1,0 +1,6 @@
+<resources>
+    <color name="status_ok_text">#81C995</color>
+    <color name="status_ok_bg">#1B3322</color>
+    <color name="status_err_text">#F2B8B5</color>
+    <color name="status_err_bg">#410E0B</color>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="ic_launcher_bg">#1C1B1F</color>
+    <color name="status_ok_text">#146C2E</color>
+    <color name="status_ok_bg">#E6F4EA</color>
+    <color name="status_err_text">#B3261E</color>
+    <color name="status_err_bg">#F9DEDC</color>
+</resources>
